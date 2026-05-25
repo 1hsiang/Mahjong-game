@@ -69,12 +69,7 @@ Poker/
 
 透過這次實作，我練習到 Windows Forms 的動態元件產生、PictureBox 圖片顯示、按鈕事件處理、List 資料結構、遞迴判斷邏輯，以及音效播放。也更了解如何把既有專案改造成新的遊戲規則。
 
-## GitHub Commit 建議
+## 執行截圖
+![image alt](https://github.com/1hsiang/Mahjong-game/blob/b44943720e6be7b0ec5707d61de59f55fbbc33d1/%E5%9F%B7%E8%A1%8C%E6%88%AA%E5%9C%96.png)
 
-```text
-git add .
-git commit -m "Create poker mahjong game layout"
-git commit -m "Implement draw discard and win checking logic"
-git commit -m "Add README and gameplay instructions"
-```
 
