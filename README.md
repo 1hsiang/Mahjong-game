@@ -71,5 +71,5 @@ Poker/
 
 ## 執行截圖
 ![image alt](https://github.com/1hsiang/Mahjong-game/blob/b44943720e6be7b0ec5707d61de59f55fbbc33d1/%E5%9F%B7%E8%A1%8C%E6%88%AA%E5%9C%96.png)
-
+![image alt](https://github.com/1hsiang/Mahjong-game/blob/29af55e854097d69abfd9b0441a0873e4159d2d8/%E5%9F%B7%E8%A1%8C%E6%88%AA%E5%9C%962.png)
 
